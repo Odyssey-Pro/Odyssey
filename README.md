@@ -341,6 +341,59 @@ See the LICENSE file for applicable licensing terms.
 
 **Built for Security Researchers. Powered by Intelligence.**
 
+## 👥 Contributors
+
+Odyssey Pro is independently developed and maintained
+with the support of advanced artificial intelligence
+and open-source technologies.
+
+### 🐎 Development Team
+
+| Contributor | Contribution |
+|-------------|--------------|
+| [Odyssey-Pro](https://github.com/Odyssey-Pro) | Founder, Lead Developer & Maintainer |
+| [ChatGPT — OpenAI](https://chatgpt.com/) | AI-assisted development, architecture, scripting, debugging and documentation |
+| [Claude — Anthropic](https://claude.ai/) | AI-assisted programming, code review and optimization |
+
+### 🛠️ Technology Acknowledgements
+
+| Technology | Contribution |
+|------------|--------------|
+| [Kali Linux](https://www.kali.org/) | Cybersecurity development and testing environment |
+| [Ollama](https://ollama.com/) | Local AI model execution and offline processing |
+| [Qwen](https://github.com/QwenLM) | Local AI-powered security analysis and intelligent reporting |
+
+### 🤖 Powered by AI & Open Source
+
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge)](https://chatgpt.com/)
+[![Claude](https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge)](https://claude.ai/)
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com/)
+[![Qwen](https://img.shields.io/badge/Qwen-AI-615CED?style=for-the-badge)](https://github.com/QwenLM)
+
+### ❤️ Special Thanks
+
+Special appreciation to OpenAI, Anthropic, the Kali Linux
+team, the Ollama team, the Qwen development team and
+the global open-source cybersecurity community for
+their valuable technologies, innovation and contributions
+to the advancement of cybersecurity and artificial intelligence.
+
+Odyssey Pro welcomes contributions, feedback, bug reports
+and innovative ideas from developers and security researchers
+around the world.
+
+### Disclaimer
+
+Odyssey Pro is an independent open-source project.
+It is not officially affiliated with, endorsed by,
+or sponsored by any of the organizations mentioned above.
+
+---
+
+**Built with Passion. Powered by AI. Inspired by Open Source.**
+
+
 ⭐ **Star this repository if you find Odyssey Pro useful.**
 
 </div>
