@@ -1,0 +1,94 @@
+
+# ============================================================
+# ODYSSEY PRO
+# Git Ignore Configuration
+# Privacy | Security | Confidentiality
+# ============================================================
+
+# SECURITY ASSESSMENT REPORTS
+reports/
+results/
+output/
+outputs/
+scans/
+targets/
+*.pdf
+*.html
+*.log
+
+# TEXT REPORTS
+*.txt
+
+# Preserve official AI prompt files
+!prompts/
+!prompts/*.txt
+
+# Preserve dependency files
+!requirements.txt
+
+# CREDENTIALS AND SECRETS
+.env
+.env.*
+*.key
+*.pem
+*.token
+*.secret
+credentials.json
+secrets.json
+config.local.json
+api_keys.txt
+
+# TEMPORARY FILES
+tmp/
+temp/
+cache/
+.cache/
+*.tmp
+*.bak
+*.swp
+*.old
+
+# PYTHON ENVIRONMENT
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# LOCAL AI MODELS
+models/
+*.gguf
+*.safetensors
+.ollama/
+
+# DATABASE FILES
+*.db
+*.sqlite
+*.sqlite3
+
+# COMPRESSED FILES
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# EDITOR CONFIGURATION
+.vscode/
+.idea/
+
+# OPERATING SYSTEM FILES
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# PRESERVE PROJECT ASSETS
+!assets/
+!assets/logo.png
+!screenshots/
+
+# ============================================================
+# ODYSSEY PRO
+# Discover. Enumerate. Analyze. Secure.
+# ============================================================
