@@ -1,143 +1,346 @@
-ODYSSEY PRO
 
+<div align="center">
 
+<img src="assets/logo.png" alt="Odyssey Pro" width="450">
 
-AI-Powered Security Recon & Analysis Platform
+# ⚔️ ODYSSEY PRO
 
+### AI-POWERED SECURITY RECONNAISSANCE & ANALYSIS FRAMEWORK
 
-Overview
+**DISCOVER • ENUMERATE • ANALYZE • SECURE**
 
-Odyssey Pro is a cybersecurity reconnaissance and security analysis framework designed for security researchers, ethical hackers, penetration testers and bug bounty hunters.
+![Version](https://img.shields.io/badge/VERSION-1.0.0-red?style=for-the-badge)
+![Platform](https://img.shields.io/badge/PLATFORM-LINUX-blue?style=for-the-badge&logo=linux)
+![Language](https://img.shields.io/badge/LANGUAGE-BASH-green?style=for-the-badge&logo=gnubash)
+![AI Engine](https://img.shields.io/badge/AI-OLLAMA-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge)
+![License](https://img.shields.io/badge/LICENSE-MIT-yellow?style=for-the-badge)
 
-It combines security assessment tools with local AI-powered report analysis, reducing manual report review and helping researchers identify potential security weaknesses.
+**Intelligent Reconnaissance. Local AI. Actionable Security Insights.**
 
-Key Features
+[Overview](#-overview) •
+[Features](#-key-features) •
+[Installation](#-installation) •
+[Usage](#-usage) •
+[AI Engine](#-local-ai-engine)
 
-Automated reconnaissance and enumeration
+</div>
 
-Web technology identification
+---
 
-Network service assessment
+## 🎯 OVERVIEW
 
-URL discovery and filtering
+**ODYSSEY PRO** is an AI-powered cybersecurity reconnaissance, enumeration and security analysis framework designed for ethical hackers, penetration testers, security researchers and bug bounty hunters.
 
-Local AI-powered security analysis
+Odyssey Pro integrates established cybersecurity tools with locally hosted artificial intelligence to transform complex reconnaissance data into structured, actionable security insights.
 
-Ollama model selection
+Unlike conventional reconnaissance scripts, Odyssey Pro combines automated data collection, intelligent report processing and AI-assisted security assessment within a unified workflow.
 
-Customizable AI analysis prompts
+> **One Framework. Multiple Security Tools. Intelligent Analysis.**
 
-Prioritized URL analysis
+---
 
-Domain-based report organization
+## ⚡ KEY FEATURES
 
-TXT, PDF and HTML reporting
+| Capability | Description |
+|:---|:---|
+| 🔍 Automated Reconnaissance | Collect security assessment data through an integrated workflow. |
+| 🌐 Web Technology Detection | Identify web technologies, frameworks and server information. |
+| 🛡️ Network Enumeration | Identify exposed ports, services and available network information. |
+| 🕷️ URL Discovery | Discover and organize web application endpoints. |
+| 🎯 Intelligent URL Filtering | Prioritize up to 100 relevant URLs for AI analysis. |
+| 🧠 Local AI Analysis | Analyze reconnaissance results using Ollama. |
+| 🔐 Privacy-Focused AI | Process AI reports locally without paid cloud APIs. |
+| 📝 Custom AI Prompts | Customize security analysis and final review instructions. |
+| 📂 Organized Reports | Store assessment results in domain-specific directories. |
+| 📊 Multiple Export Formats | Generate TXT, PDF and HTML reports. |
+| ⚙️ Model Selection | Select an available Ollama model. |
+| 🐎 Live Progress | Monitor assessment and AI analysis progress. |
 
+---
 
+## 🏗️ SYSTEM ARCHITECTURE
 
-Privacy-focused local AI processing
+```mermaid
+flowchart TD
+    A[Authorized Target] --> B[Odyssey Pro Engine]
+    B --> C[Reconnaissance]
+    B --> D[Enumeration]
+    B --> E[Web Analysis]
+    C --> F[Consolidated Report]
+    D --> F
+    E --> F
+    F --> G[Data Processing]
+    G --> H[Local Ollama AI]
+    H --> I[Security Analysis]
+    I --> J[Final Review]
+    J --> K[TXT Report]
+    J --> L[PDF Report]
+    J --> M[HTML Report]
+```
 
-Supported Tools
+---
 
-Nmap
+## 🛠️ INTEGRATED SECURITY TOOLS
 
-WhatWeb
+| Tool | Function |
+|:---|:---|
+| **Nmap** | Network and service enumeration |
+| **WhatWeb** | Web technology identification |
+| **Katana** | Web crawling and endpoint discovery |
+| **Nuclei** | Template-based security assessment |
+| **Assetfinder** | Subdomain discovery |
+| **enum4linux** | SMB and Windows enumeration |
+| **Ollama** | Local artificial intelligence engine |
 
-Katana
+---
 
-Nuclei
+## 🧠 LOCAL AI ENGINE
 
-Assetfinder
+Odyssey Pro integrates with **Ollama** to provide locally hosted AI-assisted security analysis.
 
-enum4linux
+### AI Analysis Capabilities
 
-Ollama
+- Identify potential security weaknesses.
+- Review reconnaissance and enumeration results.
+- Highlight possible false positives.
+- Identify missing evidence.
+- Prioritize findings for manual verification.
+- Generate structured security assessment reports.
+- Perform a final review of AI-generated findings.
 
-Subfinder
+### Compatible Model Examples
 
-Assetfinder
+| Model | Recommended Use |
+|:---|:---|
+| Qwen3 4B | Lightweight local analysis |
+| Qwen3.5 4B | General security report analysis |
+| Qwen 8B | More detailed analysis on capable hardware |
+| Custom Ollama Models | Specialized analysis requirements |
 
-Dig
+Model compatibility and performance depend on available hardware, context length and the installed Ollama version.
 
-Whois
+> **Your security reports remain local during local AI processing.**
 
-System Requirements
+---
 
-Kali Linux or compatible Linux distribution
+## 💻 SYSTEM REQUIREMENTS
 
-Bash
+| Component | Requirement |
+|:---|:---|
+| Operating System | Kali Linux / compatible Linux |
+| Processor | 64-bit processor |
+| RAM | 8 GB recommended, 16 GB preferred |
+| Storage | 10 GB or more recommended |
+| Shell | Bash |
+| AI Engine | Ollama |
+| Programming Environment | Python 3 |
+| Internet | Required for external reconnaissance |
+| GPU | Optional for supported AI acceleration |
 
-Python 3
+---
 
+## 🚀 INSTALLATION
 
+### 1. Clone the Repository
 
-Recommended minimum 8 GB RAM
-
-Ollama with a compatible local AI model
-
-Internet connection for authorized reconnaissance
-
-
-
-Installation
-
-Clone the repository:
-
+```bash
 git clone https://github.com/YOUR_USERNAME/Odyssey-Pro.git
+```
 
+### 2. Open the Project Directory
+
+```bash
 cd Odyssey-Pro
+```
 
+### 3. Set Execution Permission
+
+```bash
 chmod +x odyssey.sh
+```
 
+### 4. Prepare the AI Engine
 
+Ensure Ollama is installed and running.
 
-Ensure the required dependencies are installed before execution.
+```bash
+ollama --version
+```
 
-AI Integration
+Check the available local models:
 
-Odyssey Pro integrates with Ollama to analyze security reports locally without requiring a paid cloud AI API.
+```bash
+ollama list
+```
 
-AI-generated findings require independent manual verification before being reported as vulnerabilities.
+Install a compatible model if required.
 
+Ensure all required security tools are installed before running Odyssey Pro.
 
-Project Roadmap
+---
 
-Improved AI accuracy
+## ▶️ USAGE
 
-False-positive reduction
+Use Odyssey Pro exclusively against systems you own or have explicit authorization to assess.
 
-Enhanced report formatting
+```bash
+./odyssey.sh
+```
 
-Scan progress dashboard
+Follow the program instructions and select an available local AI model when prompted.
 
-Historical report comparison
+---
 
-Dependency management
+## 📁 PROJECT STRUCTURE
 
-Improved error handling
+```text
+Odyssey-Pro/
+│
+├── odyssey.sh
+├── install.sh
+├── README.md
+├── LICENSE
+├── SECURITY.md
+├── DISCLAIMER.md
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+├── .gitignore
+│
+├── assets/
+│   └── logo.png
+│
+├── prompts/
+│   ├── odyssey_security_analyst.txt
+│   └── odyssey_final_review.txt
+│
+├── screenshots/
+│
+└── reports/
+```
 
+---
 
+## 📊 SECURITY REPORTING
 
-*Responsible Use*
+Odyssey Pro is designed to produce organized security assessment reports.
 
-Odyssey Pro is intended exclusively for educational purposes, authorized penetration testing and legitimate security research.
+| Format | Purpose |
+|:---|:---|
+| TXT | Raw assessment and AI analysis |
+| PDF | Professional security reporting |
+| HTML | Browser-based report viewing |
 
-Users must obtain appropriate authorization before conducting security assessments.
+### Report Analysis Areas
 
+- Executive summary
+- Reconnaissance results
+- Potential security findings
+- Risk assessment
+- Supporting evidence
+- False-positive considerations
+- Manual verification requirements
+- Remediation recommendations
 
+AI-generated findings are not automatically confirmed vulnerabilities.
 
-Contributing
+---
 
-Contributions, suggestions and bug reports are welcome.
+## 🔒 PRIVACY & SECURITY
 
+Odyssey Pro is designed to support local AI processing through Ollama.
 
+- No paid cloud AI API required for local inference.
+- Customizable analysis prompts.
+- Local security report storage.
+- Researcher-controlled AI model selection.
+- Independent verification of AI findings.
 
-License
+External reconnaissance tools may communicate with authorized targets or third-party services.
 
-MIT License, subject to confirmation before release.
+Never upload confidential assessment reports, credentials or sensitive target information to a public repository.
 
+---
 
-ODYSSEY PRO — Discover. Analyze. Secure.
+## 📸 SCREENSHOTS
 
+### Odyssey Pro Terminal Interface
 
-*All the Best* 
+<!-- Add your terminal screenshot here. -->
+
+### Local AI Security Analysis
+
+<!-- Add your AI analysis screenshot here. -->
+
+### Professional Security Reports
+
+<!-- Add a redacted sample report screenshot here. -->
+
+---
+
+## 🗺️ DEVELOPMENT ROADMAP
+
+- [x] Automated reconnaissance workflow
+- [x] Local Ollama integration
+- [x] Custom AI analysis prompts
+- [x] Domain-based report organization
+- [x] Prioritized URL analysis
+- [x] TXT, PDF and HTML reporting
+- [ ] Interactive security dashboard
+- [ ] Historical assessment comparison
+- [ ] Advanced false-positive reduction
+- [ ] Improved dependency management
+- [ ] Expanded automated testing
+- [ ] Enhanced AI report accuracy
+
+---
+
+## 🤝 CONTRIBUTING
+
+Contributions from the cybersecurity and open-source community are welcome.
+
+- Report software bugs.
+- Suggest new features.
+- Improve documentation.
+- Improve report accuracy.
+- Contribute security and reliability improvements.
+
+Please follow responsible disclosure practices.
+
+---
+
+## ⚠️ LEGAL DISCLAIMER
+
+**Odyssey Pro is intended exclusively for educational purposes, authorized penetration testing and legitimate security research.**
+
+Users are responsible for obtaining appropriate authorization before performing security assessments.
+
+Do not use this software against unauthorized systems or in violation of applicable laws or bug bounty program policies.
+
+AI-generated findings must be independently verified before being submitted as confirmed vulnerabilities.
+
+---
+
+## 📜 LICENSE
+
+See the LICENSE file for applicable licensing terms.
+
+---
+
+<div align="center">
+
+## 🐎 ODYSSEY PRO
+
+### THE NEXT STEP IN INTELLIGENT SECURITY RECONNAISSANCE
+
+**Precision • Intelligence • Security**
+
+![Cybersecurity](https://img.shields.io/badge/CYBER-SECURITY-red?style=for-the-badge)
+![Local AI](https://img.shields.io/badge/LOCAL-AI-blue?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/OPEN-SOURCE-green?style=for-the-badge)
+
+**Built for Security Researchers. Powered by Intelligence.**
+
+⭐ **Star this repository if you find Odyssey Pro useful.**
+
+</div>
