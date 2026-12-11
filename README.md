@@ -145,7 +145,7 @@ Model compatibility and performance depend on available hardware, context length
 ### 1. Clone the Repository
 
 ```bash
-[git clone https://github.com/YOUR_USERNAME/Odyssey-Pro.git](https://github.com/Odyssey-Pro/Odyssey.git)
+git clone https://github.com/Odyssey-Pro/Odyssey.git
 ```
 
 ### 2. Open the Project Directory
